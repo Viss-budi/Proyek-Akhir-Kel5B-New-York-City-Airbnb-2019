@@ -1,0 +1,24 @@
+{
+  "varian": 1,
+  "nama": "Dasar",
+  "anggota": "(Avis Budiman Tauladani, 2488010002)",
+  "fitur_numerik": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 39107,
+  "mae": 85.79373535178699,
+  "rmse": 195.5069849695745,
+  "r2": 0.04528350213150123,
+  "r2_latih": 0.035886998725752295,
+  "cv_rata": 0.038156062249600844,
+  "cv_simpangan": 0.010037527003665619,
+  "sidik_jari_uji": "92e17c6c66d736a4",
+  "catatan": "Seluruh fitur numerik apa adanya, imputasi median, tanpa penskalaan dan tanpa kolom kategorik."
+}
