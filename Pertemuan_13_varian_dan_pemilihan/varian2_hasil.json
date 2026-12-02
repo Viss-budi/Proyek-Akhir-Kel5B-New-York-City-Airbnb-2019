@@ -1,0 +1,26 @@
+{
+  "varian": 2,
+  "nama": "Perlakuan Data",
+  "anggota": "(Moh.Farid Ilham G, 2488010066)",
+  "fitur_numerik": [
+    "latitude",
+    "longitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "fitur_kategorik": [],
+  "baris_latih": 23900,
+  "mae": 188.24582259298688,
+  "rmse": 653.8634135557014,
+  "r2": -9.678836709146701,
+  "r2_latih": 0.0694780805149181,
+  "cv_rata": 0.07363462517148311,
+  "cv_simpangan": 0.017839855864682525,
+  "sidik_jari_uji": "92e17c6c66d736a4",
+  "baris_dibuang": 15207,
+  "persen_dibuang": 38.89,
+  "catatan": "Pencilan IQR dibuang dari data latih (15207 baris, 38.9%), lalu fitur numerik diskalakan."
+}
