@@ -1,0 +1,31 @@
+{
+  "varian": 3,
+  "nama": "Pemilihan Fitur",
+  "anggota": "(Dawwas Zakka Sutiono, 2488010015)",
+  "fitur_numerik": [
+    "longitude"
+  ],
+  "fitur_kategorik": [
+    "neighbourhood_group",
+    "neighbourhood",
+    "room_type"
+  ],
+  "baris_latih": 39107,
+  "mae": 70.05197862198787,
+  "rmse": 187.72036219120295,
+  "r2": 0.11981768586452934,
+  "r2_latih": 0.10344269386101423,
+  "cv_rata": 0.10268720218114188,
+  "cv_simpangan": 0.024470441785402152,
+  "sidik_jari_uji": "92e17c6c66d736a4",
+  "ambang_korelasi": 0.11,
+  "numerik_dibuang": [
+    "latitude",
+    "minimum_nights",
+    "number_of_reviews",
+    "reviews_per_month",
+    "calculated_host_listings_count",
+    "availability_365"
+  ],
+  "catatan": "Fitur numerik disaring pada ambang korelasi 0.11, kolom kategorik ditambahkan lewat one-hot."
+}
