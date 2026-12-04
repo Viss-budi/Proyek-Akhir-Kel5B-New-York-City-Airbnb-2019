@@ -2,6 +2,7 @@
 # app.py - Aplikasi web prediksi dengan Streamlit
 # Jalankan dengan:  streamlit run app.py
 # =====================================================================
+from pathlib import Path
 import json
 import joblib
 import pandas as pd
@@ -14,8 +15,9 @@ st.set_page_config(page_title="Prediksi Regresi Linear", layout="centered")
 # pengguna menekan tombol.
 @st.cache_resource
 def muat_berkas():
-    model = joblib.load("model_regresi.joblib")
-    with open("metadata.json", encoding="utf-8") as f:
+    folder = Path(__file__).parent
+    model = joblib.load(folder / "model_regresi.joblib")
+    with open(folder / "metadata.json", encoding="utf-8") as f:
         meta = json.load(f)
     return model, meta
 
